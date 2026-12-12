@@ -1,52 +1,20 @@
-# Silash | Software Engineer Portfolio
+# silashayri.com
 
-Siyah arka planlı, matrix efektli, minimal ve etkileyici tek sayfa kişisel web sitesi.
+Personal website of Silas Hayri — a single, static page built with plain HTML and CSS (no build step, no JavaScript).
 
-## Özellikler
+## Structure
 
-- Matrix rain animasyonu arka planda
-- Glitch efektli isim animasyonu
-- Typing animasyonu ile dinamik metinler
-- Hover efektli sosyal medya linkleri
-- Tam responsive tasarım
-- Siyah arka plan, yeşil neon tema
-- Sade ama etkileyici görünüm
+- `index.html` – home page
+- `privacy-policy.html` – privacy policy
+- `style.css` – shared styles (automatic light/dark theme)
+- `avatar.png` – profile photo
 
-## Özelleştirme
-
-1. **index.html** dosyasında:
-   - `SILASHA` kısmını kendi isminizle değiştirin
-   - Link URL'lerini güncelleyin (GitHub, LinkedIn, Twitter, Email)
-   - `yourusername` ve `your.email@example.com` kısımlarını değiştirin
-
-2. **script.js** dosyasında:
-   - `phrases` dizisindeki metinleri kendi ifadelerinizle değiştirin
-
-3. **style.css** dosyasında:
-   - Renkleri değiştirmek için `#0f0` (yeşil) değerini başka renk kodlarıyla değiştirebilirsiniz
-   - Font boyutlarını ayarlayabilirsiniz
-
-## Çalıştırma
+## Run locally
 
 ```bash
-# Basit HTTP server ile
 python3 -m http.server 8000
-
-# Veya
-npx serve
 ```
 
-Tarayıcınızda `http://localhost:8000` adresini açın.
+Then open `http://localhost:8000`.
 
-## Teknolojiler
-
-- HTML5
-- CSS3 (Animasyonlar, Glitch efekti)
-- Vanilla JavaScript (Matrix rain, Typing animasyonu)
-- Canvas API
-
-## Lisans
-
-Kişisel kullanım için özgürce kullanabilirsiniz.
-
-
+Deployed with GitHub Pages (custom domain in `CNAME`).
