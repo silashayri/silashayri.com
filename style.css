@@ -81,7 +81,12 @@ a {
   flex: 1;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  grid-auto-rows: minmax(150px, auto);
+  grid-template-rows: repeat(3, minmax(130px, auto)) auto;
+  grid-template-areas:
+    "profile profile github   github"
+    "profile profile twitter  twitter"
+    "profile profile linkedin linkedin"
+    "email   email   email    email";
   gap: var(--gap);
   align-content: center;
 }
@@ -128,8 +133,7 @@ a {
 }
 
 .profile {
-  grid-column: span 2;
-  grid-row: span 2;
+  grid-area: profile;
   justify-content: flex-end;
 }
 
@@ -214,18 +218,20 @@ h1 {
   color: var(--muted);
 }
 
-.cat-card {
-  align-items: center;
-  justify-content: center;
+.github {
+  grid-area: github;
 }
 
-.cat-figure {
-  width: 72px;
-  height: auto;
+.twitter {
+  grid-area: twitter;
+}
+
+.linkedin {
+  grid-area: linkedin;
 }
 
 .email {
-  grid-column: span 2;
+  grid-area: email;
 }
 
 /* Footer */
@@ -330,13 +336,18 @@ h1 {
 
 @media (max-width: 860px) {
   .bento {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(5, auto);
+    grid-template-areas:
+      "profile"
+      "github"
+      "twitter"
+      "linkedin"
+      "email";
     padding-top: 2rem;
   }
 
   .profile {
-    grid-column: span 2;
-    grid-row: auto;
     min-height: 320px;
   }
 }
@@ -348,10 +359,6 @@ h1 {
 
   .tile {
     padding: 1.15rem;
-  }
-
-  .email {
-    grid-column: span 2;
   }
 }
 
