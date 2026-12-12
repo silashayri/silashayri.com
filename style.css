@@ -73,6 +73,7 @@ a {
 
 /* Bento grid */
 .bento {
+  position: relative;
   width: 100%;
   max-width: 980px;
   margin: 0 auto;
@@ -207,78 +208,20 @@ h1 {
   color: var(--muted);
 }
 
-/* GitHub tile */
-.github {
-  grid-column: span 2;
-  grid-row: span 2;
-}
-
-.github .tile-top {
-  margin-bottom: 1.25rem;
-}
-
 .gh-meta {
   margin-top: 0.25rem;
   font-size: 0.85rem;
   color: var(--muted);
 }
 
-.repos {
-  list-style: none;
-  display: grid;
-  gap: 0.5rem;
-  margin-top: auto;
-  padding-top: 1rem;
+.cat-card {
+  align-items: center;
+  justify-content: center;
 }
 
-.repo {
-  position: relative;
-  z-index: 1;
-  display: flex;
-  flex-direction: column;
-  gap: 0.1rem;
-  padding: 0.7rem 0.9rem;
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  background: rgba(127, 127, 127, 0.06);
-  text-decoration: none;
-  transition: background 0.2s ease, border-color 0.2s ease;
-}
-
-.repo:hover {
-  background: rgba(99, 102, 241, 0.12);
-  border-color: rgba(129, 140, 248, 0.45);
-}
-
-.repo-name {
-  font-size: 0.92rem;
-  font-weight: 600;
-}
-
-.repo-desc {
-  font-size: 0.8rem;
-  color: var(--muted);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.stretch {
-  display: inline-block;
-  text-decoration: none;
-}
-
-.stretch::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: var(--radius);
-}
-
-.cta {
-  margin-top: auto;
-  font-size: 0.9rem;
-  color: var(--muted);
+.cat-figure {
+  width: 72px;
+  height: auto;
 }
 
 .email {
@@ -391,13 +334,9 @@ h1 {
     padding-top: 2rem;
   }
 
-  .profile,
-  .github {
+  .profile {
     grid-column: span 2;
     grid-row: auto;
-  }
-
-  .profile {
     min-height: 320px;
   }
 }
